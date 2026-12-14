@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+launch.out
+video/*.mp4
+video/*.wav
+video/*-tmp.mp4
+SPEC.md
+README-interno.md
+BRIEF-AGY.md
+INFORME.md
